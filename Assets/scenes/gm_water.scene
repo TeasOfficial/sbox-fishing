@@ -1,0 +1,3524 @@
+{
+  "__guid": "391fd28e-6515-bd96-c92c-e9083d740da1",
+  "GameObjects": [
+    {
+      "__guid": "65272bc2-a7b1-4714-b749-624d6884787f",
+      "Flags": 0,
+      "Name": "Sun",
+      "Rotation": "-0.4285836503510561,-0.2575190374550271,0.7423286577013642,-0.44603605678833974",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "c5eb48a8-768e-95da-870a-6fa84af6a88e",
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "0.996,1,0.949,1",
+          "Shadows": true,
+          "SkyColor": "0.447,0.655,0.694,1"
+        }
+      ]
+    },
+    {
+      "__guid": "aefee13c-2a80-89c2-6360-d6e9c8d6819a",
+      "Flags": 0,
+      "Name": "2D Skybox",
+      "Tags": "skybox",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "089c7fb3-f7ec-2238-d1d6-8817375b4906",
+          "SkyMaterial": "materials/skybox/skybox_day_01.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "5772605e-77d8-4143-835b-9470b4dbe790",
+          "Texture": "textures/cubemaps/default2.vtex",
+          "Bounds": {
+            "Mins": "-16000,-16000,-22000",
+            "Maxs": "16000,16000,9600"
+          },
+          "DelayBetweenUpdates": 0.1,
+          "Feathering": 0.02,
+          "FrameInterval": 5,
+          "MaxDistance": 32768,
+          "Projection": "Sphere",
+          "RenderDynamically": false,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "OnEnabled",
+          "ZFar": 4096,
+          "ZNear": 16
+        }
+      ],
+      "Position": "0,0,6079"
+    },
+    {
+      "__guid": "f178bd50-01fa-bc32-14a4-7d7f757e0bfc",
+      "Flags": 0,
+      "Name": "Camera",
+      "Position": "-704,-192,6142",
+      "Rotation": "0,0.0871557,0,0.9961947",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "80be9514-1ad7-daf4-1de9-97216a8dd595",
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "FieldOfView": 60,
+          "IsMainCamera": true,
+          "Orthographic": false,
+          "OrthographicHeight": 1204,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 49152,
+          "ZNear": 1
+        },
+        {
+          "__type": "Sandbox.Bloom",
+          "__guid": "cb8d1f45-2e32-60c1-fe74-a2444fa884e6",
+          "Mode": "Additive",
+          "Strength": 0.5,
+          "Threshold": 0.5
+        },
+        {
+          "__type": "Sandbox.Tonemapping",
+          "__guid": "ba364bb0-bf9a-681e-ab13-7bfb4635ea69",
+          "__version": 1,
+          "ExposureCompensation": 0,
+          "ExposureMethod": "RGB",
+          "MaximumExposure": 2,
+          "MinimumExposure": 1,
+          "Mode": "Legacy",
+          "Rate": 1
+        },
+        {
+          "__type": "Sandbox.Sharpen",
+          "__guid": "f7acd30a-1fba-d9a1-91d7-d852eee3f8bf",
+          "Scale": 0.2
+        }
+      ]
+    },
+    {
+      "__guid": "655cc538-5251-21ab-c6e7-14cefc4792e6",
+      "Flags": 0,
+      "Name": "Fishing",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Fishing.Harbor",
+          "__guid": "4d902623-4603-b41b-2fb8-189fe5fe1817",
+          "__enabled": true,
+          "Flags": 0
+        }
+      ]
+    },
+    {
+      "__guid": "7b57e529-9296-5182-c054-5ed34ce30e39",
+      "Name": "Pier 00",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-512,0,6048",
+      "Scale": "10.24,10.24,1.28",
+      "Components": [
+        {
+          "__guid": "2295d268-6047-3bcc-b77b-fb4df6e7c548",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x512.vmat",
+          "Tint": "0.76,0.77,0.73,1"
+        },
+        {
+          "__guid": "ef90275f-06b4-8846-9c39-9167534bb559",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "17ba2cef-314f-40db-20fa-ba191deaafb1",
+      "Name": "Pier 01",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "0,0,6048",
+      "Scale": "10.24,25.6,1.28",
+      "Components": [
+        {
+          "__guid": "09308493-4eff-947e-ce12-fc217fd8f640",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x1280.vmat",
+          "Tint": "0.76,0.77,0.73,1"
+        },
+        {
+          "__guid": "13a12c62-8ece-85cf-cc54-6f04045bbc0e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "eab3ae54-dbcc-f8a3-b2c0-1e0454d8d7e7",
+      "Name": "Pier 02",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,544,6048",
+      "Scale": "10.24,3.84,1.28",
+      "Components": [
+        {
+          "__guid": "47bf6ad9-397d-934a-3a19-a01d9e93aea8",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x192.vmat",
+          "Tint": "0.76,0.77,0.73,1"
+        },
+        {
+          "__guid": "f9474987-7cb1-5a40-396c-0fa53286ec40",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "26be4c43-6796-a315-6907-9f83513139bc",
+      "Name": "Pier 03",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,-544,6048",
+      "Scale": "10.24,3.84,1.28",
+      "Components": [
+        {
+          "__guid": "b00880d7-e83a-69e0-37b1-538522861179",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x192.vmat",
+          "Tint": "0.76,0.77,0.73,1"
+        },
+        {
+          "__guid": "713bb287-4aa7-5a47-93ed-54e4b4e88750",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "15335609-e412-cd54-b8e3-353d55ac9260",
+      "Name": "Pier 04",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,0,6048",
+      "Scale": "10.24,5.12,1.28",
+      "Components": [
+        {
+          "__guid": "2d057846-86d3-6a6d-3252-6a9d41f6940b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x256.vmat",
+          "Tint": "0.76,0.77,0.73,1"
+        },
+        {
+          "__guid": "388b5a88-a82e-e59e-ebe3-c078e2be89c8",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "64a48020-aa6c-4507-955e-82551bcbc146",
+      "Name": "Pier 05",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,442,6048",
+      "Scale": "10.24,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "dd699c7f-8ce8-a6bf-31ba-200edf2ae43a",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "eb11c615-e425-81ea-4782-474bbfb323b2",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "5f304043-2098-baba-ceb1-12436c9acfc3",
+      "Name": "Pier 06",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "262,288,6048",
+      "Scale": "0.24,5.92,1.28",
+      "Components": [
+        {
+          "__guid": "8cda86dd-b466-fec0-4e8e-df7533c98823",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x296.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "1d8a5966-5bce-e373-8573-bac1cc30ceef",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "1adde8a5-10d1-70a1-9c3e-4379928cdc77",
+      "Name": "Pier 07",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,134,6048",
+      "Scale": "10.24,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "b75832cd-c1d5-dd02-56dc-0b2af09a8c4d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "2a96683f-27b7-4507-ad88-a2d16fc39798",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "68fb664b-e5ee-8b67-1123-b453e5944649",
+      "Name": "Pier 08",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "262,-288,6048",
+      "Scale": "0.24,5.92,1.28",
+      "Components": [
+        {
+          "__guid": "19dde459-d8a6-29ee-3e8d-45d246e7199d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x296.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "6d1aaaa3-93f4-4627-3db4-2b3051ec08f9",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "bf52844a-6162-3c96-8bb8-711cf81e937b",
+      "Name": "Pier 09",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,-442,6048",
+      "Scale": "10.24,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "e487fc92-564a-3c6a-f9ae-03e78c9a4f94",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "66cc7ceb-61f8-83ba-4d8a-7930fed44bdb",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "af43eef8-4461-1b07-3c4a-b86ea9d30152",
+      "Name": "Pier 10",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "512,-134,6048",
+      "Scale": "10.24,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "c17007f1-a5dd-45c8-bc20-28c834997ebc",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "932056c8-7a68-9f13-e859-4b7ad02228d3",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "59128fec-f9b0-41b6-68e6-38cd1d0ba51d",
+      "Name": "Pier 11",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "256,646,6048",
+      "Scale": "20.48,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "f8308c8c-4ca7-898f-cae0-533f189814f9",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_1024x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "5c5e9d73-c2b6-81f7-f52f-93399d840b96",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "32c99082-91e1-5d48-f21e-89109252efb0",
+      "Name": "Pier 12",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "256,-646,6048",
+      "Scale": "20.48,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "e310c0f6-67b2-9b57-6b5a-f1db6bb0e6a6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_1024x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "2a5c54e4-1f7b-9bee-321a-b3d1f82a5b00",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "2fe95ed9-30b1-6f5a-9282-e7af332fbddc",
+      "Name": "Pier 13",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "774,544,6048",
+      "Scale": "0.24,4.32,1.28",
+      "Components": [
+        {
+          "__guid": "98e96947-9d59-a934-dcc4-837d4f6dc64f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x216.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "625884c1-19e3-7daa-f9e0-31b78d400208",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "02f77813-1fc4-1d51-757d-8b925a54a6d2",
+      "Name": "Pier 14",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "774,0,6048",
+      "Scale": "0.24,5.6,1.28",
+      "Components": [
+        {
+          "__guid": "0dd8c107-6b70-efdc-321d-f8066c6692ce",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x280.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "07e6601a-80be-0611-322c-d73d91812342",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "186d5a4e-7c65-73a3-196a-85b55058cdf5",
+      "Name": "Pier 15",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "774,-544,6048",
+      "Scale": "0.24,4.32,1.28",
+      "Components": [
+        {
+          "__guid": "c6d66869-2b16-ef88-f8a5-9d2ebdbd81d9",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x216.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "3baffdc0-0699-bacf-e2c2-b18fe3743d29",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "fb02dd81-c775-eeb5-3ffc-902e1f07957a",
+      "Name": "Pier 16",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-262,454,6048",
+      "Scale": "0.24,7.92,1.28",
+      "Components": [
+        {
+          "__guid": "7bd42cc2-b190-c9d9-6b18-ad9acb7a9360",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x396.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "77bba54a-8502-f3ba-fa10-bf773e3ffbf4",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "dcea1d4c-0764-2058-8f2e-c33653305bd5",
+      "Name": "Pier 17",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-518,262,6048",
+      "Scale": "10,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "bbfca6db-0492-0c51-7cf2-802b4218b023",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_500x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "f813dcae-25cb-327b-0534-161ce90fd8d0",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "def34dd5-2821-6ef3-522f-6bbe0b1813ed",
+      "Name": "Pier 18",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-774,6,6048",
+      "Scale": "0.24,10.48,1.28",
+      "Components": [
+        {
+          "__guid": "5e3237a9-18c3-94ef-688e-8af0a6953c04",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x524.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "9c3ea6a8-435e-eea3-09f6-d5ae78ab6c49",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "30064902-fcf5-7755-8a86-e470f9265b9b",
+      "Name": "Pier 19",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-524,-262,6048",
+      "Scale": "10.24,0.24,1.28",
+      "Components": [
+        {
+          "__guid": "b0ec7e28-30ac-5a7c-80c3-59e3c44957f0",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_512x12.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "a4aca7ee-26be-936d-6694-4b888f8cc5e1",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "9e4aa71a-b576-c37c-81e9-344b32949a45",
+      "Name": "Pier 20",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-262,-454,6048",
+      "Scale": "0.24,7.92,1.28",
+      "Components": [
+        {
+          "__guid": "59eb41dd-468a-24ca-dda1-129e99367146",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/gm_water/slab_12x396.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__guid": "05fd76bd-fc00-006a-25a3-bd59e153530c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "e85b8124-924c-5f09-2b22-74e0a40d120f",
+      "Name": "Sand 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "0,0,-15232",
+      "Scale": "614.4,614.4,5.12",
+      "Components": [
+        {
+          "__guid": "7dfdb8d4-194b-b312-fa36-7576dca26ade",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "0.42,0.366,0.236,1"
+        },
+        {
+          "__guid": "8816b2ba-0a2b-f7b4-2f9e-fd302736374a",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "043450c4-163d-6499-413f-5e205dcfd447",
+      "Name": "Sand 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "-15232,0,-4513",
+      "Scale": "5.12,614.4,423.64",
+      "Components": [
+        {
+          "__guid": "4b97c9cf-a49e-5748-9807-854f404fb9b8",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "0.42,0.366,0.236,1"
+        },
+        {
+          "__guid": "d3735072-3db0-890d-8c67-49df1f51e44e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "e662a657-1f46-a55a-6b26-71973d30ce7b",
+      "Name": "Sand 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "128,15232,-4513",
+      "Scale": "609.28,5.12,423.64",
+      "Components": [
+        {
+          "__guid": "56e75964-edea-9cbe-b2e4-2df115bfc866",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "0.42,0.366,0.236,1"
+        },
+        {
+          "__guid": "e81382ba-2087-9cda-8bf2-b1c4b1b9424f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "08ee31d7-5e32-b51b-027e-4bfdef7bbed9",
+      "Name": "Sand 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "15232,-128,-4513",
+      "Scale": "5.12,609.28,423.64",
+      "Components": [
+        {
+          "__guid": "9521ef5a-4a24-6306-fd78-cc1cc7783a6e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "0.42,0.366,0.236,1"
+        },
+        {
+          "__guid": "975e9657-45f4-f5ff-7359-3e84884b0802",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "4d44be1b-7697-6f5b-a1f8-e5edae577ba8",
+      "Name": "Sand 4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "solid",
+      "Position": "0,-15232,-4513",
+      "Scale": "604.16,5.12,423.64",
+      "Components": [
+        {
+          "__guid": "72ddbfdd-68f5-4532-4ece-24b3550ff41c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "0.42,0.366,0.236,1"
+        },
+        {
+          "__guid": "cfc6e10a-4257-0ac5-f74c-8f65d4244f4e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.BoxCollider",
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true
+        }
+      ]
+    },
+    {
+      "__guid": "f144feda-54a5-08fb-88f8-4a3b6f464703",
+      "Name": "Ocean",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "water",
+      "Position": "0,0,6079",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "9f9c4804-5a64-c8ee-f5d8-5060251214e3",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.WaterBody",
+          "Ocean": false,
+          "Size": "30720,30720",
+          "Depth": 21439,
+          "WaveHeight": 0.12
+        }
+      ]
+    },
+    {
+      "__guid": "4dd338bd-75fc-f527-5176-189cbe329432",
+      "Name": "Spawn 01",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,-192,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "568e814c-1bfa-7e95-747a-670c7cd16a75",
+      "Name": "Spawn 02",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,-112,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "2d40c7c7-d02f-457d-a1bc-f8d3c484dade",
+      "Name": "Spawn 03",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,-32,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "ae847c2c-e0b0-5790-a702-41b9fc8033dc",
+      "Name": "Spawn 04",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,48,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "6d3ad003-7dde-6005-77c1-5595a186f12b",
+      "Name": "Spawn 05",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,128,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "781616d9-6ddb-fb2e-0250-943b75378561",
+      "Name": "Spawn 06",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-704,208,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "5096b24d-e428-c6c8-e3d6-970edaba51f4",
+      "Name": "Spawn 07",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,208,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "771f9ae8-1d40-d6a7-8da5-e25e00e12e81",
+      "Name": "Spawn 08",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,128,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "dddbbe79-3d90-3bf5-ced1-6768e3dd4664",
+      "Name": "Spawn 09",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,48,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "8c7d7240-2cca-5e69-4728-43ba7e9f34b3",
+      "Name": "Spawn 10",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,-32,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "ae781867-3199-a8ac-c706-6469aa051d6a",
+      "Name": "Spawn 11",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,-112,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "c45f445d-3af1-ab62-ef1a-b13252260317",
+      "Name": "Spawn 12",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-624,-192,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "79b122dc-47d6-9a46-b6c1-f0ce66b124e9",
+      "Name": "Spawn 13",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,208,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "085d1f00-3091-ee2d-f974-6443ae51dbf1",
+      "Name": "Spawn 14",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,128,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "f9ab2e3c-41ef-f6df-cbfd-800e45259dba",
+      "Name": "Spawn 15",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,48,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "b41053a4-46bb-6a87-c516-67d82cb7ccdf",
+      "Name": "Spawn 16",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,-32,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "54172894-66f4-f400-89c2-afa81670e283",
+      "Name": "Spawn 17",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,-112,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "dbfe33fb-d83a-0483-f600-ed29567d0473",
+      "Name": "Spawn 18",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-544,-192,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "69dbbf6f-8a74-99ed-347a-c4527b060e28",
+      "Name": "Spawn 19",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,208,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "32ff2b51-b693-c9da-a4f5-5c46f7d60c19",
+      "Name": "Spawn 20",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,128,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "98b68dfc-2aee-5705-fd9b-a5a04d841f8a",
+      "Name": "Spawn 21",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,48,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "59518cb7-c4e2-5893-6eda-e2b5c1948ec8",
+      "Name": "Spawn 22",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,-32,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "0b5400df-52f3-d29d-6575-c53f5dcc1c65",
+      "Name": "Spawn 23",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,-112,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "6ff00669-5b46-d42c-e3f7-5b1d0b9057eb",
+      "Name": "Spawn 24",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-464,-192,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "f9f8470e-0e9c-76e4-2af2-cc6e1efe31c0",
+      "Name": "Spawn 25",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,208,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "3ced8012-e9dd-a4b5-721e-e135d64108c2",
+      "Name": "Spawn 26",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,128,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "5bdb0f49-fcc0-7483-c58d-af43b371c6d9",
+      "Name": "Spawn 27",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,48,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "deb70205-3392-4243-b536-30ff109119f9",
+      "Name": "Spawn 28",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,-32,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "ae66a9a5-0694-98cc-0107-f38ececeab3c",
+      "Name": "Spawn 29",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,-112,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "c0f1f484-8334-7f1d-7173-84c3900aa9f1",
+      "Name": "Spawn 30",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "spawnpoint",
+      "Position": "-384,-192,6081",
+      "Scale": "1,1,1",
+      "Components": []
+    },
+    {
+      "__guid": "80fc2dc0-f771-e675-3525-94f518d68d62",
+      "Name": "Merchant test1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "fishing_merchant",
+      "Position": "-186,370,6117",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "e79f52fb-7d7b-640b-7a56-f5da2e3d23a7",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/fisherman_804be8.vmdl"
+        }
+      ]
+    },
+    {
+      "__guid": "b0e73266-0817-71d9-a4a1-f0ef35cd7069",
+      "Name": "Quest marker 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "",
+      "Position": "-186,370,6173",
+      "Scale": "0.08,0.08,0.26",
+      "Components": [
+        {
+          "__guid": "9b918f0f-ede0-02ea-948b-047cc542c834",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "1,0.59,0.06,1"
+        }
+      ]
+    },
+    {
+      "__guid": "948f1933-651d-b9d7-3dff-98ec54651717",
+      "Name": "Quest marker 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "",
+      "Position": "-186,370,6161",
+      "Scale": "0.08,0.08,0.08",
+      "Components": [
+        {
+          "__guid": "cc480ff2-6573-0f68-05b9-9b3e4669f867",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/default/white.vmat",
+          "Tint": "1,0.59,0.06,1"
+        }
+      ]
+    },
+    {
+      "__guid": "9226e96b-4572-da5e-5c3a-78e72303dfec",
+      "Name": "Mooring -1 307",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,-152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "782c2caf-b61c-f172-444a-ef17ba236013",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "396834be-a104-6f79-0a4c-8a43fddc917b",
+      "Name": "Mooring -1 307 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,-152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "f59ef123-c67e-4925-07ac-0d5e297555dd",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "ddd99cd1-c675-e53f-43c9-8bb2c63ccc96",
+      "Name": "Mooring -1 307 cleat",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,-133,6084",
+      "Scale": "0.46,0.46,0.46",
+      "Components": [
+        {
+          "__guid": "6f7a600d-77b4-6571-4e12-c62cd59f2685",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dock01_cleat01a_104bf3.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "b8f742b4-e961-a43d-9243-f14f3e279861",
+      "Name": "Mooring -1 307 lantern",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,-152,6185",
+      "Scale": "0.73,0.73,0.73",
+      "Components": [
+        {
+          "__guid": "ecd12ab9-9d83-b407-f37d-c34171ea56f7",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "a679cc59-a0af-cfd1-dffe-0aee2ed74a39",
+      "Name": "Mooring -1 307 pool",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_light",
+      "Position": "307,-130,6234",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "356fcb74-c9e3-c5a2-a3d0-a89839139b1c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.PointLight",
+          "Radius": 216,
+          "LightColor": "1.6,0.85,0.38,1",
+          "Shadows": false
+        }
+      ]
+    },
+    {
+      "__guid": "06bfebee-ea78-8793-cf83-0f4574bbb008",
+      "Name": "Mooring -1 526",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,-152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "9228693a-34c4-ce0a-2fc5-3d0e2dd1a039",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "e78d5a83-0d84-6b72-6b23-30eecad18e2f",
+      "Name": "Mooring -1 526 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,-152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "1f1e3ee8-b5e4-d558-8fcc-994f6e7dc125",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "ae60546d-718d-a45d-3876-00baaf5e57ea",
+      "Name": "Mooring -1 526 cleat",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,-133,6084",
+      "Scale": "0.46,0.46,0.46",
+      "Components": [
+        {
+          "__guid": "a9d679bc-a8a5-3126-42ab-cdb6ac964b90",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dock01_cleat01a_104bf3.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "58ba9d52-9ea7-5fc6-c559-c74339c44286",
+      "Name": "Mooring -1 733",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "733,-152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "44fb0b54-4adc-eca2-231d-e01a11ad4cbf",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "b7cbff80-1be0-0054-f7f1-b878e0446ea8",
+      "Name": "Mooring -1 733 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "733,-152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "06814eac-a015-8cc5-0d20-0177201d24ee",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "96a84c18-c6e6-54df-d139-04cabb92d084",
+      "Name": "Entry -1 -648",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-648,-284,5992",
+      "Scale": "1.48,1.48,0.48",
+      "Components": [
+        {
+          "__guid": "d0f87d4f-fdfa-5770-a9d0-187e8e76f0d5",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "4539a631-2270-7686-e110-a635039a2f35",
+      "Name": "Entry -1 -648 lamp",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-648,-284,6182",
+      "Scale": "0.78,0.78,0.78",
+      "Components": [
+        {
+          "__guid": "c7fb591d-55a2-439c-edbe-6560f37ba2c6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "4d897f81-1851-c922-cd9b-bb5bab8dc9ad",
+      "Name": "Entry -1 -358",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-358,-284,5992",
+      "Scale": "1.48,1.48,0.48",
+      "Components": [
+        {
+          "__guid": "b5c40d23-b51c-46f8-8efa-2be7c2458466",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "6e77e720-e279-735b-8e76-be5b55940800",
+      "Name": "Entry -1 -358 lamp",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-358,-284,6182",
+      "Scale": "0.78,0.78,0.78",
+      "Components": [
+        {
+          "__guid": "c19c81d1-685d-af64-b701-009150283166",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "5bec5dfe-3219-b649-3d73-0ec66ddf9dd7",
+      "Name": "Outer piles -1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,-664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "f4a97e9d-e9cd-c6e8-86cb-7fba98840fcd",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "8e81d8e7-c894-fe0c-b430-35f04c300766",
+      "Name": "Inner piles -1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,-425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "6a665d99-d30d-9d62-2e54-716c226e86c1",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "a90cc8c0-9f04-97bf-68d7-28e072c6569b",
+      "Name": "Outer piles -1 510",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "510,-664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "eef7e8d5-ebf4-92ce-cc50-43257646c094",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "03b0aa0f-fa6f-1a77-1efe-1d370d792429",
+      "Name": "Inner piles -1 510",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "510,-425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "ffa79333-2c8c-0d0a-bbd3-676b3b00ac2f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "397fe12d-c131-88b5-62c3-960d9a3e3078",
+      "Name": "Outer piles -1 750",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "750,-664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "71249302-6af4-7920-6d77-d32a77103791",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "ee62c679-1b26-ff00-caec-9015bb355050",
+      "Name": "Inner piles -1 750",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "750,-425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "2334850f-0e80-00fd-741e-e1ac6772a7cd",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "6b045431-009d-f141-300d-742dbf67d2ec",
+      "Name": "Channel -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "1180,-431,6123",
+      "Scale": "1.14,1.14,1.14",
+      "Components": [
+        {
+          "__guid": "8a7990ff-ef2a-d92c-0fbb-ade39534ba02",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/channelmarker01a_325a78.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.3420201433256687,0.9396926207859084"
+    },
+    {
+      "__guid": "4308104b-2cd6-ab53-8b16-bbda310cada8",
+      "Name": "Buoy -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "1670,-721,6066",
+      "Scale": "1.02,1.02,1.02",
+      "Components": [
+        {
+          "__guid": "9adea74c-4999-ba40-6abd-3603ff696c99",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/buoy01_1e4122.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.3826834323650898,0.9238795325112867"
+    },
+    {
+      "__guid": "c6c5430a-de4a-3285-9c76-5ac361335c40",
+      "Name": "Skiff -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "473,-366,6090",
+      "Scale": "1.38,1.38,1.38",
+      "Components": [
+        {
+          "__guid": "efb598a6-96bd-97bd-04b7-240ffdea87c0",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/boat002b_b26a09.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.6883545756937539,0.7253743710122877"
+    },
+    {
+      "__guid": "21329a60-e54a-9593-21da-f36e4538c599",
+      "Name": "Outer skiff -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "53,-738,6092",
+      "Scale": "1.62,1.62,1.62",
+      "Components": [
+        {
+          "__guid": "325dc696-c417-0193-b0f6-b46017f3287d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/boat002b_b26a09.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,-0.7132504491541816,0.7009092642998509"
+    },
+    {
+      "__guid": "89d42470-17c0-3de7-6b34-50ff74fd3c04",
+      "Name": "Edge stripe -1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,-115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "ee396ce8-1dce-a74d-6396-fa5765ac0eb6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "b94db2a4-6fd3-737f-5a3a-b5100f15ca3c",
+      "Name": "Edge dash -1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "338,-115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "2f4eef52-e8f6-bc20-1e60-5cd1a18f11c6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "afe1cbad-b795-ceeb-169d-8d8cc63e4295",
+      "Name": "Edge stripe -1 508",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "508,-115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "75b49a8c-bf04-f477-b07f-7bec4992279f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "5cdcc0ca-efca-e82d-5d5d-f9a23d53011e",
+      "Name": "Edge dash -1 508",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "556,-115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "274b4693-86d0-6079-4162-ec845e5e28f2",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "28e4fd89-1f34-65ec-d169-dadbebaac025",
+      "Name": "Edge stripe -1 726",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "726,-115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "a689417d-75a2-4595-15e1-e4460cc954bd",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "ac3a0e0f-1756-7fa4-a795-23e950a29c9b",
+      "Name": "Edge dash -1 726",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "774,-115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "870536a5-a36d-9545-fef1-2335b106024e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "cb9a4b80-a53e-cc34-a628-3b7426be7d29",
+      "Name": "Mooring 1 307",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "d528476c-ad19-e983-ddd8-03dd9b525e62",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "a642afb6-2821-ec5e-c14a-59f6b5c97303",
+      "Name": "Mooring 1 307 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "f0675401-50cc-861f-fa14-f5d522f92c1b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "860cfb7c-df2d-63ee-1dc1-273cbfed3d6e",
+      "Name": "Mooring 1 307 cleat",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,133,6084",
+      "Scale": "0.46,0.46,0.46",
+      "Components": [
+        {
+          "__guid": "f0a82776-be9c-eadc-fc3b-e21d1c452864",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dock01_cleat01a_104bf3.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "26478718-f45d-0709-d20e-839d663bc5bd",
+      "Name": "Mooring 1 307 lantern",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "307,152,6185",
+      "Scale": "0.73,0.73,0.73",
+      "Components": [
+        {
+          "__guid": "50c67450-4d20-18d3-0210-3de04780ea3c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "1487c564-d195-5e34-717d-49d7796867d6",
+      "Name": "Mooring 1 307 pool",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_light",
+      "Position": "307,130,6234",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "82be34b6-c371-5d6e-bbc2-df5e402c380b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.PointLight",
+          "Radius": 216,
+          "LightColor": "1.6,0.85,0.38,1",
+          "Shadows": false
+        }
+      ]
+    },
+    {
+      "__guid": "a3dbc3fb-4f19-0ea3-97fd-7422eb8c3f52",
+      "Name": "Mooring 1 526",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "672226b2-324b-00b4-d70c-8788e75767f4",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "a78b920f-9a7d-384d-7573-8bbdb76ba3a0",
+      "Name": "Mooring 1 526 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "89efbe74-4cfa-f913-2456-5bc5b66103e3",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "bc0bb27b-e1ef-e357-a17d-12a85628bcdc",
+      "Name": "Mooring 1 526 cleat",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "526,133,6084",
+      "Scale": "0.46,0.46,0.46",
+      "Components": [
+        {
+          "__guid": "5ad5540f-ef94-2c53-5f72-d2c7387929e1",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dock01_cleat01a_104bf3.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "f9ff02e0-75a5-e8a0-6d40-3e0f94a840ac",
+      "Name": "Mooring 1 733",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "733,152,6001",
+      "Scale": "1.24,1.24,0.46",
+      "Components": [
+        {
+          "__guid": "5f393285-8b8f-fbbb-50d2-638d43262394",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "0a0da5c5-375c-3dab-2df3-8cf885bfca4c",
+      "Name": "Mooring 1 733 cap",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "733,152,6121",
+      "Scale": "0.36,0.36,0.1",
+      "Components": [
+        {
+          "__guid": "9432bff0-df20-7468-2e77-3aaac4d7bff4",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "aff526d0-ac19-8503-29b4-42b1fba145fe",
+      "Name": "Entry 1 -648",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-648,284,5992",
+      "Scale": "1.48,1.48,0.48",
+      "Components": [
+        {
+          "__guid": "58e88c91-aec5-17a5-456c-6b03fdf36174",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "7b97eaf3-293a-3f1e-2681-6b2f0a7d43e0",
+      "Name": "Entry 1 -648 lamp",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-648,284,6182",
+      "Scale": "0.78,0.78,0.78",
+      "Components": [
+        {
+          "__guid": "f1e5fe0c-be87-10a8-f74d-55182b14da50",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "6e38b4e1-6c0a-295e-8519-5070bdb59bfe",
+      "Name": "Entry 1 -358",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-358,284,5992",
+      "Scale": "1.48,1.48,0.48",
+      "Components": [
+        {
+          "__guid": "7e9bc316-002f-8091-90f7-9acf85984f98",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "1833e06b-2b62-4976-8974-98fa749670f3",
+      "Name": "Entry 1 -358 lamp",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-358,284,6182",
+      "Scale": "0.78,0.78,0.78",
+      "Components": [
+        {
+          "__guid": "45406dcc-568e-a822-097f-6f45b84e630c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/light_streetlight_1adc04.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7071067811865475,0.7071067811865476"
+    },
+    {
+      "__guid": "538ed394-6fa2-6615-40e1-4293b9749eff",
+      "Name": "Outer piles 1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "ed0e0309-4dc6-c337-5fff-525fa8183e89",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "78e8b271-2f2a-e526-a24e-8f224d91a740",
+      "Name": "Inner piles 1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "cb01baeb-6abd-d916-6fd8-c4cee18dd522",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "8f3a7320-7ab3-33c8-07cf-5786c2375401",
+      "Name": "Outer piles 1 510",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "510,664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "9a9c52ff-5dc7-9c77-53ca-f7ee9f410b68",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "664e05f7-bed2-dec9-d2f2-9fce1b3c333f",
+      "Name": "Inner piles 1 510",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "510,425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "3144bac9-7057-8f03-be74-f95a8700d91d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "6d0dbdfd-a607-a369-7f1b-01d50303fa0e",
+      "Name": "Outer piles 1 750",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "750,664,5981",
+      "Scale": "1.5,1.5,0.56",
+      "Components": [
+        {
+          "__guid": "7577d759-9678-1ae3-4c04-c3cf2da9d571",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "ff661969-9b30-0906-8608-cdb5f659f68d",
+      "Name": "Inner piles 1 750",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "750,425,5986",
+      "Scale": "1,1,0.49",
+      "Components": [
+        {
+          "__guid": "dd7835b3-444d-7814-8aa0-60d9d954f43f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "68e677ec-4ae9-9cfe-e60d-7299378823c1",
+      "Name": "Channel 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "1180,431,6123",
+      "Scale": "1.14,1.14,1.14",
+      "Components": [
+        {
+          "__guid": "bc024ef7-cd98-3960-2610-0da97df4b2cb",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/channelmarker01a_325a78.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.3420201433256687,0.9396926207859084"
+    },
+    {
+      "__guid": "9df92c49-f397-6767-7e30-024445b2bac1",
+      "Name": "Buoy 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "1670,721,6066",
+      "Scale": "1.02,1.02,1.02",
+      "Components": [
+        {
+          "__guid": "0addb7fe-5af4-7eb3-c687-fc2274e2d2fd",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/buoy01_1e4122.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.3826834323650898,0.9238795325112867"
+    },
+    {
+      "__guid": "ed473d28-f44e-96ce-f1b1-bfb1fd859243",
+      "Name": "Skiff 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "473,366,6090",
+      "Scale": "1.38,1.38,1.38",
+      "Components": [
+        {
+          "__guid": "ca575210-a134-0087-b273-df1ff2f0e508",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/boat002b_b26a09.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.6883545756937539,0.7253743710122877"
+    },
+    {
+      "__guid": "d1c5be7e-c9c7-6c7f-6286-0cbc52e92656",
+      "Name": "Outer skiff 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "53,738,6092",
+      "Scale": "1.62,1.62,1.62",
+      "Components": [
+        {
+          "__guid": "c21999a9-4925-76e6-d205-5c837c83eb72",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/boat002b_b26a09.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.7132504491541816,0.7009092642998509"
+    },
+    {
+      "__guid": "74cdcc5a-ee68-a4d0-337d-55302120d59e",
+      "Name": "Edge stripe 1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "290,115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "09720d85-84f1-f454-162d-d6c103e66eb2",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "3ebf3be3-f7ca-f773-9120-877f1585a3be",
+      "Name": "Edge dash 1 290",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "338,115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "9e9bc9d6-dfb6-ae97-9d52-2ac11a9eacea",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "c8bff046-0d62-b8cc-7f25-81e6f6f5bd23",
+      "Name": "Edge stripe 1 508",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "508,115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "b938e01e-5046-cff1-8b98-c889fb342511",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "f8f4c29c-443e-2d7b-6569-0f0ba7e09253",
+      "Name": "Edge dash 1 508",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "556,115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "767467ad-146c-b628-3fc0-96792274fe56",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "f4ba3d2e-fcdf-cc3c-f8d8-06ae88f4317c",
+      "Name": "Edge stripe 1 726",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "726,115,6080.14",
+      "Scale": "1.56,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "54e89814-1acf-d5d6-6081-d12bb5f86582",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "aafa51cd-09a8-3e46-8588-5c6241ff7d8c",
+      "Name": "Edge dash 1 726",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "774,115,6080.14",
+      "Scale": "0.2,0.06,0.0036",
+      "Components": [
+        {
+          "__guid": "90221363-3aa9-31e3-ee12-d024b409e88e",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.88,0.14,0.04,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "60b02f27-3277-6a1b-cbaa-d135c1511c6a",
+      "Name": "Market awning -4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,298,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "9d8e1146-45b5-259e-0dbd-ef89eee0bff6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "3646452a-da80-291e-0d18-d61b278cadbf",
+      "Name": "Market valance -4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,298,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "aa848b6a-a469-baac-565c-ef5814b55cd3",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "8e09a3f1-58fb-011a-e526-a197258b5eee",
+      "Name": "Market front -4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-277,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "7407f4c9-6e85-219a-9a9f-bce885330712",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "c2df94df-b564-40ad-0376-4919fe2221e0",
+      "Name": "Market awning -3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,316,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "bd8f2d11-5ad5-8ca1-32c5-79922af4242f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "57622638-57c5-9cdc-24ad-ae8faf5379f5",
+      "Name": "Market valance -3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,316,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "99f4ada5-6380-ff3a-264b-05cd75d92d04",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "6c5b4284-ef0a-ae82-a9af-b898a932d316",
+      "Name": "Market front -3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-261,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "691c7c01-b3a5-88a5-85e7-f49ece141026",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "03f07ee1-dc3a-454e-2084-9226e95be585",
+      "Name": "Market awning -2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,334,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "63672fec-d243-672f-0df6-1a77f3ceae8b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "b7333391-ea24-389d-5137-d2d54f2ca099",
+      "Name": "Market valance -2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,334,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "c616205c-8dd2-9599-1a96-964df9be030c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "ee974c7d-c006-4e79-eba7-61d7d7828e58",
+      "Name": "Market front -2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-245,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "c0c5f1bc-e46e-11ed-05a0-861b2952818c",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "b9aaf77f-4846-3ae2-1000-2d556a1a5df8",
+      "Name": "Market awning -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,352,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "394465e8-7151-0be0-daef-bf56e6c80edb",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "be93fcf9-71ce-bf44-cebe-62b414cb3faf",
+      "Name": "Market valance -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,352,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "a38aeec5-6a2f-fd15-1fd4-0a9fb9089fbe",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "2bccf967-5c24-ae0f-2c3f-29a98bcd1176",
+      "Name": "Market front -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-229,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "3affdbab-b660-86a1-0afe-5b06745a18ee",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "c033a1c9-430a-ee2f-8f4e-2ea6587df60e",
+      "Name": "Market awning 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,370,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "3078ade4-b0a1-ddea-ace1-4883bc1f8d14",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "1355084e-4662-dd8f-5ee1-f98335e9b3ff",
+      "Name": "Market valance 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,370,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "9a1056b5-fa8a-dc25-3830-afc6bda7781d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "facf976b-db5d-4ff8-1b10-97e022c3bd88",
+      "Name": "Market front 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "97f1db30-a85c-8ad4-6836-478b941553b8",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "68945c5d-64b5-5d06-6bf4-17e5136b5f63",
+      "Name": "Market awning 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,388,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "a3c19491-6f0f-e0e3-2605-cdaa20f87b78",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "d4a303ee-a62f-b733-6a9b-168811598c36",
+      "Name": "Market valance 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,388,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "46d6e311-0744-2457-12de-ed5f181afc03",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "98dd8240-0586-6919-7a68-960d23d9b9dd",
+      "Name": "Market front 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-197,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "95363d09-83b1-9033-7836-b4825efe3d95",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "57ab75ae-b4c1-f8ea-d872-267e4e87ad31",
+      "Name": "Market awning 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,406,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "cc523953-6b99-4954-0c7e-1260bc6d3cd6",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "b4505290-c5b8-e2da-b931-c7363d8fd121",
+      "Name": "Market valance 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,406,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "4126d54b-5de8-3448-de09-bec639482d0f",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "cc032acd-add4-a583-e465-dc3e0076ae78",
+      "Name": "Market front 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-181,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "791e32eb-5f34-bc4e-2d25-3f4cd133dbcc",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "0aa7778f-d92b-5592-41cf-cfac8229fa22",
+      "Name": "Market awning 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,424,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "756567ff-4fde-618e-81a2-f65a86fe8fca",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "7c07b792-7272-f8e0-85cc-d426112cd491",
+      "Name": "Market valance 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,424,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "5b43f6ec-8902-6482-a674-afc46e02e5db",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "0976fa68-c88d-7727-5ac3-4cae7e127cbf",
+      "Name": "Market front 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-165,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "139f25b7-689f-bcc0-ee84-eea48479f387",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "b850827e-88fd-6237-8021-37ea6433ad92",
+      "Name": "Market awning 4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-213,442,6209",
+      "Scale": "3.04,0.36,0.14",
+      "Components": [
+        {
+          "__guid": "1181b9da-0ddc-f467-6345-9fff05b787be",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "9b73f900-4a9a-1ef8-6cf4-c133dfabaaeb",
+      "Name": "Market valance 4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-139,442,6200",
+      "Scale": "0.08,0.36,0.24",
+      "Components": [
+        {
+          "__guid": "9b356691-1c06-86f5-1d28-e32e80d6bfc2",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "0f082063-71c0-122d-e780-3531ef213093",
+      "Name": "Market front 4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-149,288,6200",
+      "Scale": "0.32,0.08,0.24",
+      "Components": [
+        {
+          "__guid": "2b98171d-18ad-b4d1-8042-f5fe51584e40",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "c5d14a68-183b-3551-47db-976469792cfa",
+      "Name": "Market mast 303",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-282,303,6078",
+      "Scale": "0.86,0.86,0.52",
+      "Components": [
+        {
+          "__guid": "f13791ea-3d29-b35b-f140-5952c52164a1",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "fce60907-2a72-1927-f4a1-a75dcaeb909a",
+      "Name": "Market mast 433",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-282,433,6078",
+      "Scale": "0.86,0.86,0.52",
+      "Components": [
+        {
+          "__guid": "a07e90a6-a7b0-f4f7-6f08-24ad9dce994b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/dockpole01a_13f038.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "95cf3af2-6c42-47da-513a-95caf84047b2",
+      "Name": "Market crossbar",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-281,370,6203",
+      "Scale": "0.26,3.3,0.2",
+      "Components": [
+        {
+          "__guid": "03875919-acff-5a6a-bd8e-399220af9aea",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.08,0.13,0.15,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "bb87ea61-5505-7f89-d09b-487fff4d5ec9",
+      "Name": "Market crate",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-289,379,6104",
+      "Scale": "0.87,0.87,0.87",
+      "Components": [
+        {
+          "__guid": "d1a2e8a7-19d3-65c8-14be-1f444fdb5501",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/wood_crate001a_6a8927.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.13052619222005157,0.9914448613738104"
+    },
+    {
+      "__guid": "fcc3201f-94d4-2db7-2fec-7eaf56063c0b",
+      "Name": "Market cage",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-288,379,6132",
+      "Scale": "0.94,0.94,0.94",
+      "Components": [
+        {
+          "__guid": "6d284d4c-954f-e0ff-d362-b99b9dbbaf4d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/crabpot_9b0072.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Rotation": "0,0,0.08715574274765817,0.9961946980917455"
+    },
+    {
+      "__guid": "f9720a5e-05cb-080e-25a7-d63bee12b504",
+      "Name": "Market float",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-302,371,6080",
+      "Scale": "1.3,3.1,0.18",
+      "Components": [
+        {
+          "__guid": "1e492e0f-cf52-307e-fe7d-12accd51b517",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.035,0.25,0.29,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "8343ecb4-38aa-80d4-505c-142798b4ae31",
+      "Name": "Warm light at the merchant",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_light",
+      "Position": "-186,370,6185",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "91ed2c31-8168-cfc1-8b1f-7474d018c3d4",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.PointLight",
+          "Radius": 188,
+          "LightColor": "1.6,0.85,0.38,1",
+          "Shadows": false
+        }
+      ]
+    },
+    {
+      "__guid": "37b4a257-8497-8b94-0b1b-038ae8c07ff0",
+      "Name": "Wayfinding 0 -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-427,-191,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "bc8d66b4-e6bb-359f-0b5a-284eff3947ba",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,0.3987490689252462,0.917060074385124"
+    },
+    {
+      "__guid": "30e7aff2-05ef-bd0c-7f3a-4c284e30126c",
+      "Name": "Wayfinding 0 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-427,-173,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "c9895a03-07eb-c0e0-a825-67968710e9f7",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,-0.14780941112961063,0.9890158633619168"
+    },
+    {
+      "__guid": "3bd9d4d9-21c1-70bb-b917-c6a811a634af",
+      "Name": "Wayfinding 1 -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-193,-126,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "7b46dde1-9c5c-3b0a-2ceb-d75e72e42f80",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,0.4694715627858908,0.882947592858927"
+    },
+    {
+      "__guid": "1cbe3dd2-b864-8d57-03e9-c7270faecbbb",
+      "Name": "Wayfinding 1 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "-193,-108,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "83c686f3-bc92-cd03-c7bb-852e3edd634a",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,-0.0697564737441253,0.9975640502598242"
+    },
+    {
+      "__guid": "150054d2-beeb-71fe-9b1e-715e3c8b1c75",
+      "Name": "Wayfinding 2 -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "42,-39,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "269a0f47-0a60-1166-a685-d3d6659659fa",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,0.3826834323650898,0.9238795325112867"
+    },
+    {
+      "__guid": "cb82c0ec-1240-7999-8c45-bd9dc25d5475",
+      "Name": "Wayfinding 2 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "42,-21,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "f9c9663c-278e-43ba-804f-c6fdeb319b3d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,-0.16504760586067763,0.9862856015372314"
+    },
+    {
+      "__guid": "ed9b5316-5592-f09c-b46b-2053cfd11e5e",
+      "Name": "Wayfinding 3 -1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "220,-9,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "663b1f25-f91b-194d-b0b0-c66964a20a08",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,0.27563735581699916,0.9612616959383189"
+    },
+    {
+      "__guid": "56c8f265-1e51-65a3-4469-79b9f7e1cbe8",
+      "Name": "Wayfinding 3 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "220,9,6080.26",
+      "Scale": "0.7,0.12,0.0044",
+      "Components": [
+        {
+          "__guid": "04ca46e8-7fa4-5493-91e2-29714dbbe4d4",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.94,0.85,0.63,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ],
+      "Rotation": "0,0,-0.27563735581699916,0.9612616959383189"
+    },
+    {
+      "__guid": "e252b529-0e0c-d306-e165-15f41f8d907f",
+      "Name": "Headland 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16440,4790,6119",
+      "Scale": "234.6938775510204,138.95907023749368,40.64171122994652",
+      "Components": [
+        {
+          "__guid": "6a727751-9837-9d4b-f8d2-676c651eb039",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/rock_forest01c_641e1a.vmdl",
+          "Tint": "0.64,0.76,0.76,1"
+        }
+      ]
+    },
+    {
+      "__guid": "de8734ad-7c7e-0b35-1c31-9a353f3f5ca2",
+      "Name": "Headland 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16662,5930,6167",
+      "Scale": "181.40589569160997,121.2733703890854,48.44919786096257",
+      "Components": [
+        {
+          "__guid": "274a7fbc-f9c1-ce7d-74c6-16b0102b0090",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/rock_forest01c_641e1a.vmdl",
+          "Tint": "0.64,0.76,0.76,1"
+        }
+      ],
+      "Rotation": "0,0,0.26723837607825685,0.963630453208623"
+    },
+    {
+      "__guid": "7e170a61-adad-4967-4dfd-9e7b7a1ccb65",
+      "Name": "Headland 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16028,3940,6111",
+      "Scale": "115.64625850340136,88.42849924204144,29.411764705882355",
+      "Components": [
+        {
+          "__guid": "8f3609eb-7033-e352-1340-060ad3742435",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/rock_forest01c_641e1a.vmdl",
+          "Tint": "0.64,0.76,0.76,1"
+        }
+      ],
+      "Rotation": "0,0,0.5150380749100542,0.8571673007021123"
+    },
+    {
+      "__guid": "4471ddf0-4efe-e19e-0b71-6553cf35b613",
+      "Name": "Headland 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "17805,7640,6154",
+      "Scale": "362.81179138321994,174.33046993431026,54.54545454545455",
+      "Components": [
+        {
+          "__guid": "10f12d7c-7c93-1451-7440-025d9b60e221",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/rock_forest01c_641e1a.vmdl",
+          "Tint": "0.64,0.76,0.76,1"
+        }
+      ],
+      "Rotation": "0,0,0.7253743710122875,0.688354575693754"
+    },
+    {
+      "__guid": "d4bec14d-764b-e80b-816d-43ae3a7fa28c",
+      "Name": "Headland 4",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "17730,2580,6089",
+      "Scale": "318.59410430839,164.72966144517434,33.68983957219251",
+      "Components": [
+        {
+          "__guid": "0d3c2412-f663-1d69-b631-7e2d1bf43d41",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/rock_forest01c_641e1a.vmdl",
+          "Tint": "0.64,0.76,0.76,1"
+        }
+      ],
+      "Rotation": "0,0,0.8829475928589269,0.46947156278589086"
+    },
+    {
+      "__guid": "5f3eb0a6-0ed9-8218-4d27-ad96dc2b3421",
+      "Name": "North light • masonry",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16440,4790,6079",
+      "Scale": "1,1,1",
+      "Components": [
+        {
+          "__guid": "c1c3875c-0bbd-437f-176b-0c9a4c1a53a8",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/harbor/tower.vmdl",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "d9fbbd90-735c-9d9e-9785-62b51b43d3f2",
+      "Name": "North light • lens",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16440,4790,8344",
+      "Scale": "4.3,4.3,4.3",
+      "Components": [
+        {
+          "__guid": "42dbbd42-8eae-236a-d5e5-968bfcf6ad6d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/fishing/lighthouse_fresnel_light_0751c4.vmdl",
+          "Tint": "2,1.42,0.48,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "86c761c1-097b-23ba-23e4-91bb0a04bd55",
+      "Name": "Lantern mullion 0",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16579,4790,8344",
+      "Scale": "0.56,0.56,5.9",
+      "Components": [
+        {
+          "__guid": "c3dd44db-66ad-65ef-1387-d7f2c63a9e5b",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.08,0.13,0.15,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "7f0e79f7-5c4b-2440-ba9c-b8528356f3b3",
+      "Name": "Lantern mullion 1",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16440.11068941279,4928.999955927525,8344",
+      "Scale": "0.56,0.56,5.9",
+      "Components": [
+        {
+          "__guid": "f80c8a89-ed9c-2762-3f54-03e64feec052",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.08,0.13,0.15,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "2f5501da-d70b-63e5-41aa-eac1bedfa579",
+      "Name": "Lantern mullion 2",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16301.000176289872,4790.221378755392,8344",
+      "Scale": "0.56,0.56,5.9",
+      "Components": [
+        {
+          "__guid": "5b045776-d149-7c17-68e8-a0a09e58650d",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.08,0.13,0.15,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    },
+    {
+      "__guid": "07222c89-6776-d037-0c71-e5dd3bf77393",
+      "Name": "Lantern mullion 3",
+      "Enabled": true,
+      "Flags": 0,
+      "Tags": "harbor_decor",
+      "Position": "16439.667932042394,4651.000396652107,8344",
+      "Scale": "0.56,0.56,5.9",
+      "Components": [
+        {
+          "__guid": "dc2e94c2-8abb-e512-8f2c-be8b406131ef",
+          "__enabled": true,
+          "Flags": 0,
+          "__type": "Sandbox.ModelRenderer",
+          "Model": "models/dev/box.vmdl",
+          "Tint": "0.08,0.13,0.15,1",
+          "MaterialOverride": "materials/default/white.vmat"
+        }
+      ]
+    }
+  ],
+  "SceneProperties": {
+    "FixedUpdateFrequency": 50,
+    "MaxFixedUpdates": 5,
+    "NetworkFrequency": 60,
+    "NetworkInterpolation": true,
+    "ThreadedAnimation": true,
+    "TimeScale": 1,
+    "UseFixedUpdate": true,
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "Title": "gm_water",
+  "Description": "gm_water 72 / fishing",
+  "ResourceVersion": 1,
+  "__references": [],
+  "__version": 1
+}

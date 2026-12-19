@@ -1,0 +1,10 @@
+* text=auto
+*.cs text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.scene text eol=lf
+*.sbproj text eol=lf
+*.png binary
+*.wav binary
+*.obj -text
+*.mtl -text

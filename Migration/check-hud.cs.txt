@@ -1,0 +1,41 @@
+// run_csharp in an idle, single-player fishing QA play session only. Restores the two test slots.
+var h=Fishing.Harbor.Current;
+if (!Game.IsEditor || !Game.IsPlaying || h?.Local==null || h.World==null || h.SavePrefix!="fishing-editor-qa-" || h.Snapshot.People.Count!=1)return "single QA host required";
+var s=h.Local;
+var hud=Game.ActiveScene.GetAllComponents<Fishing.HarborHud>().Single();
+IEnumerable<Sandbox.UI.Panel> Walk(Sandbox.UI.Panel x){
+    foreach(var child in x.Children){
+        yield return child;
+        foreach(var o in Walk(child))yield return o;
+    }
+}
+Sandbox.UI.Panel[] All()=>Walk(hud.Panel).ToArray();
+h.Menu=true;h.Inspect="";h.Tab="背包";h.Revision++;await Task.Delay(250);
+var pages=new List<string>();
+foreach(string tab in new[]{"背包","商店","制作","厨房","设施","仓库","市场","技能","委托","图鉴","渔友","帮助","背包"}){
+    h.Tab=tab;h.Revision++;await Task.Delay(180);
+    var actual=All().OfType<Sandbox.UI.Label>().FirstOrDefault(x=>x.HasClass("big"))?.Text;
+    if(actual!=tab)return new{tab,actual};
+    var icons=All().OfType<Sandbox.UI.Image>().ToArray();
+    pages.Add(tab+" "+icons.Length+"/"+icons.Count(x=>x.Texture!=null));
+}
+var before=h.State.Me.Bag.ToArray();
+var slots=All().Where(o=>o.HasClass("slot")).ToArray();
+if(slots.Length!=20 || before.Length<2)return new{pages,count=slots.Length};
+async Task Swap(){
+    var grid=All().Where(o=>o.HasClass("slot")).ToArray();
+    grid[0].CreateEvent("onmousedown");
+    await Task.Delay(100);
+    grid[1].CreateEvent("onmouseover");await Task.Delay(100);
+    grid[1].CreateEvent("onmouseup");
+    await Task.Delay(320);
+}
+await Swap();
+bool swapped=h.State.Me.Bag[0]==before[1] && h.State.Me.Bag[1]==before[0];
+if(swapped)await Swap();
+if(!h.State.Me.Bag.SequenceEqual(before) && h.State.Me.Bag[0]==before[1])
+{
+    h.Action("swap",0,1);
+    return "second drag failed, restored via operation";
+}
+return new{pages,count=slots.Length,swapped,restored=h.State.Me.Bag.SequenceEqual(before)};

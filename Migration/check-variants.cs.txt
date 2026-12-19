@@ -1,0 +1,27 @@
+// Official run_csharp tool. Run on the idle fishing-editor-qa- scene without a menu open.
+var h=Fishing.Harbor.Current;
+if(!Game.IsEditor || !Game.IsPlaying || h?.Local==null || h.World==null ||
+   h.SavePrefix!="fishing-editor-qa-" || h.Snapshot.People.Count!=1)
+    return "isolated single player session required";
+var s=h.Local;
+
+if(s.Stage!=0 || h.Menu || h.Inspect!="")return new {busy=s.Stage,h.Menu,s.X,s.Y};
+var scene=Game.ActiveScene;
+var items=Fishing.Book.Data.Items.Values.Where(d=>d.Sources.Count>1).ToArray();
+int seen=0;
+var errors=new List<string>();
+try
+{
+    foreach(var d in items)
+    for(int i=0;i<d.Sources.Count;i++)
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        h.Variant=i;h.Inspect=d.Id;await Task.Delay(110);
+        var found=scene.GetAllComponents<ModelRenderer>()
+            .Any(r=>r.GameObject.Name==d.Name && r.Model?.ResourcePath==d.Sources[i]);
+        if(!found)errors.Add(d.Id+" "+i);else seen++;
+    }
+}
+finally{if(h.IsValid()){h.Variant=0;h.Inspect="";}}
+await Task.Delay(250);
+return new{items=items.Length,seen,errors,grips=scene.GetAllComponents<ModelRenderer>().Count(r=>r.GameObject.Name.EndsWith("grip"))};

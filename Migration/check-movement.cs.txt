@@ -1,0 +1,75 @@
+// Run through sbox-cli in a solo gm_water play session. No profile changes or second client.
+var h=Fishing.Harbor.Current;
+var scene=Game.ActiveScene;
+if(!Game.IsEditor || !Game.IsPlaying || scene?.Name!="gm_water" || h?.Snapshot.People.Count!=1 || h.Local==null || h.World==null)return "requires a single local gm_water host";
+var r=new Fishing.Rod();
+var s=r.Pose;
+s.X=324;s.Y=h.Local.Y>=0?-528:528;s.Z=2;
+using var motor=new Fishing.AnglerMotor(scene,r,false);
+var pc=motor.Controller;
+var log=new List<string>();
+var audible=new HashSet<string>();
+var sounds=new List<SoundHandle>();
+float peak=0,speed=0;
+void Check(bool ok,string message)
+{
+    if(!ok)throw new Exception(message+" / "+string.Join(" / ",log));
+}
+async Task Run(string name,float duration,float forward=0,float vertical=0,bool fast=false,bool blocked=false)
+{
+    float start=Time.Now;
+    int limit=300;
+    r.MoveX=forward;r.Vertical=vertical;s.Fast=fast;peak=s.Z;speed=0;
+    do
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        if(!pc.IsValid() || scene!=Game.ActiveScene || h.Snapshot.People.Count!=1)throw new Exception("scene changed");
+        motor.Drive(blocked);
+        await Task.Delay(14);
+        motor.Sample();
+        peak=Math.Max(peak,s.Z);speed=Math.Max(speed,pc.Velocity.WithZ(0).Length);
+        sounds.Clear();SoundHandle.GetActive(sounds);
+        foreach(var a in sounds)if(a.IsPlaying && a.SoundFile?.ResourcePath?.Contains("footstep-wood")==true && (a.Position-pc.WorldPosition).Length<110)audible.Add(a.SoundFile.ResourcePath);
+    }while(Time.Now-start<duration && --limit>0);
+    if(limit==0)throw new Exception("Paused or stalled physics");
+    log.Add($"{name} x={s.X:0.0} z={s.Z:0.0} peak={peak:0.0} eye={s.EyeHeight:0} speed={speed:0} ground={s.Grounded}/{pc.GroundSurface?.ResourceName} swim={s.Swimming} sound={audible.Count}");
+}
+await Run("idle",.32f);
+Check(s.Grounded && pc.GroundSurface?.ResourceName=="wood" && audible.Count==0,"quiet wood deck");
+await Run("walk",1.15f,1);
+Check(s.X>400 && Math.Abs(speed-pc.WalkSpeed)<2 && audible.Count>0,"native walk and wood audio");
+await Run("brake",.5f,1,0,false,true);
+Check(pc.Velocity.WithZ(0).Length<4,"menu brakes");
+await Run("duck",.35f,0,-1);
+Check(s.EyeHeight<36 && pc.IsDucking,"lowered eyes");
+await Run("stand",.32f);
+Check(s.EyeHeight>58 && !pc.IsDucking,"restored eyes");
+await Run("jump",.96f,0,1);
+Check(peak>30 && s.Grounded,"jump and land");
+await Run("reset",.18f);
+s.Lift=512;
+await Run("pad",1.7f);
+Check(peak>145 && s.Grounded && s.Lift==0,"jump pad");
+s.X=360;s.Z=2;
+await Run("warp",.3f);
+Check(Math.Abs(s.X-360)<1 && s.Grounded,"teleport");
+await Run("sprint",.77f,1,0,true);
+Check(Math.Abs(speed-pc.RunSpeed)<2,"native sprint");
+await Run("leave pier",2.05f,1);
+await Run("float",1.85f);
+Check(s.Swimming && s.Z> -46 && s.Z< -30,"breathing at the surface");
+await Run("dive",1.7f,0,-1);
+Check(s.Swimming && s.Z< -130,"dive");
+s.X=830;s.Z=-166;s.Yaw=180;
+await Run("under",1.2f,1,-1);
+Check(s.Swimming && s.X<780,"swim under the slab");
+await Run("ceiling",2.12f);
+Check(s.Z+72<=Fishing.WaterMap.Underside+1,"submerged ceiling");
+s.Yaw=0;
+await Run("escape",2.5f,1,1);
+await Run("rest",1.4f);
+Check(s.Swimming && s.X>815 && s.Z> -46,"surface outside pier");
+s.Yaw=180;
+await Run("shore",3.3f,1);
+Check(s.Grounded && !s.Swimming && s.X<780,"native ledge exit");
+return new{log,audible};

@@ -1,0 +1,12 @@
+var path=System.IO.Path.Combine(Project.Current.GetAssetsPath(),"models","fishing");
+var files=System.IO.Directory.GetFiles(path,"*.vmdl");
+var missing=new List<string>();var materialErrors=new List<string>();int textured=0;
+foreach(var f in files)
+{
+    var key="models/fishing/"+System.IO.Path.GetFileName(f);
+    var model=Model.Load(key);
+    if(model==null || model.IsError || model.Bounds.Size.Length<.001f){missing.Add(key);continue;}
+    if(model.Materials.Any(x=>x.Name.StartsWith("models/fishing/"))) textured++;
+    if(model.Materials.Any(x=>x.IsError))materialErrors.Add(key);
+}
+return new {count=files.Length,loaded=files.Length-missing.Count,textured,errors=missing.Take(5),materialErrors=materialErrors.Take(5)};

@@ -1,0 +1,25 @@
+// Run with sbox-cli run_csharp in play mode on the editor host or a joined guest.
+var h=Fishing.Harbor.Current;
+if(h==null || h.State==null || h.Local==null)return "not ready";
+h.Menu=false;
+h.Inspect="";
+h.Action("reset");
+await Task.Delay(150);
+long initial=h.State.Me.TCatch;
+h.Action("charge");
+await Task.Delay(1100);
+h.Action("throw");
+for(int i=0;i<450;i++)
+{
+    cancellationToken.ThrowIfCancellationRequested();
+    if(h.Local?.Bites>0)break;
+    await Task.Delay(100);
+}
+if(h.Local?.Bites==0)return new{result="no bite",stage=h.Local?.Stage,charge=h.Local?.Charge};
+for(int i=0;i<300 && h.Local!=null && h.Local.Stage!=0;i++){
+    if(h.World!=null)h.Move(Connection.Local,0,0,0,0,7,2);
+    else Fishing.FishingNet.Drive(0,0,0,0,7,2);
+    await Task.Delay(15);
+}
+await Task.Delay(350);
+return new{ok=h.State.Me.TCatch>initial,players=h.Snapshot.People.Count,stage=h.Local?.Stage,delta=h.State.Me.TCatch-initial,items=h.State.Me.Bag.Count,host=Networking.IsHost};

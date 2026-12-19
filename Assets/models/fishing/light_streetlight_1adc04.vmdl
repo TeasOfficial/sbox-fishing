@@ -1,0 +1,55 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc29:version{3cec427c-1b0e-4d48-a90a-0436f33a6041} -->
+{
+  rootNode = {
+    _class = "RootNode"
+    children = [
+      {
+        _class = "MaterialGroupList"
+        children = [
+          {
+            _class = "DefaultMaterialGroup"
+            remaps = [
+              {
+                from = "part0.vmat"
+                to = "models/fishing/tex_f17ffcaac72b.vmat"
+              },
+              {
+                from = "part1.vmat"
+                to = "models/fishing/tex_6bc306b97fa7.vmat"
+              },
+              {
+                from = "part2.vmat"
+                to = "models/fishing/tex_27ebfd460fd4.vmat"
+              },
+              {
+                from = "part3.vmat"
+                to = "models/fishing/tex_920907aab865.vmat"
+              },
+              {
+                from = "part4.vmat"
+                to = "models/fishing/tex_55262665a9ad.vmat"
+              }
+            ]
+            use_global_default = false
+            global_default_material = "models/fishing/tex_f17ffcaac72b.vmat"
+          }
+        ]
+      },
+      {
+        _class = "RenderMeshList"
+        children = [
+          {
+            _class = "RenderMeshFile"
+            name = "light_streetlight_1adc04"
+            filename = "models/fishing/light_streetlight_1adc04.obj"
+            import_scale = 1
+            import_filter = {
+              exclude_by_default = false
+              exception_list = []
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

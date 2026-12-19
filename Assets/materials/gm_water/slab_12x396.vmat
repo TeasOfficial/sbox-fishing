@@ -1,0 +1,7 @@
+Layer0
+{
+ shader "standard.vfx"
+ TextureColor "materials/gm_water/timber.png"
+ g_vTexCoordScale "[0.09375 3.09375]"
+ g_flRoughnessScaleFactor "1.3"
+}

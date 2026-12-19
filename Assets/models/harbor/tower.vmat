@@ -1,0 +1,5 @@
+Layer0
+{
+ shader "shaders/complex.shader"
+ TextureColor "models/harbor/tower.png"
+}

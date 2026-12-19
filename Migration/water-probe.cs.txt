@@ -1,0 +1,20 @@
+var test = new Sandbox.Scene();
+try {
+  using var scope = test.Push();
+  var obj = test.CreateObject(false);
+  var water = obj.Components.Create<Sandbox.WaterBody>();
+  water.Ocean = false;
+  water.Size = new Vector2(512,512);
+  water.Depth = 128;
+  water.WaveHeight = 0;
+  obj.Enabled = true;
+  int Level(float foot) => new[] {0,32,64}.Count(d => water.Contains(new Vector3(0,0,foot+d)));
+  return new {
+     above = water.Contains(new Vector3(0,0,8)),
+     below = water.Contains(new Vector3(0,0,-16)),
+     bottom = water.Contains(new Vector3(0,0,-148)),
+     outside = water.Contains(new Vector3(400,0,-16)),
+     levels = new[] {Level(8), Level(-8), Level(-40), Level(-72)},
+     rodThreshold = new[] { 8, -8, -40, -72 }.Select(x => Level(x) < 2).ToArray()
+  };
+} finally { test.Destroy(); }

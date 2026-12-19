@@ -1,0 +1,6 @@
+Layer0
+{
+ shader "shaders/complex.shader"
+ TextureColor "models/fishing/tex_018fb14869b8.png"
+ g_flRoughnessScale 0.75
+}

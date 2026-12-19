@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="750" viewBox="0 0 1100 750">
+<defs><pattern id="grid" width="51.2" height="51.2" patternUnits="userSpaceOnUse"><path d="M0 51.2V0H51.2" fill="none" stroke="#396770" stroke-width="1"/></pattern></defs>
+<rect width="1100" height="750" fill="#102e39"/><rect x="36" y="84" width="728" height="614" rx="12" fill="#155261"/><rect x="36" y="84" width="728" height="614" fill="url(#grid)"/>
+<g transform="translate(400,391) scale(0.4)">
+<rect x="-768" y="-256" width="512" height="512" fill="#bdc5be"/>
+<rect x="-256" y="-640" width="512" height="1280" fill="#bdc5be"/>
+<rect x="256" y="-640" width="512" height="192" fill="#bdc5be"/>
+<rect x="256" y="448" width="512" height="192" fill="#bdc5be"/>
+<rect x="256" y="-128" width="512" height="256" fill="#bdc5be"/>
+<rect x="256" y="-448" width="512" height="12" fill="#ebe4cb"/>
+<rect x="256" y="-436" width="12" height="296" fill="#ebe4cb"/>
+<rect x="256" y="-140" width="512" height="12" fill="#ebe4cb"/>
+<rect x="256" y="140" width="12" height="296" fill="#ebe4cb"/>
+<rect x="256" y="436" width="512" height="12" fill="#ebe4cb"/>
+<rect x="256" y="128" width="512" height="12" fill="#ebe4cb"/>
+<rect x="-256" y="-652" width="1024" height="12" fill="#ebe4cb"/>
+<rect x="-256" y="640" width="1024" height="12" fill="#ebe4cb"/>
+<rect x="768" y="-652" width="12" height="216" fill="#ebe4cb"/>
+<rect x="768" y="-140" width="12" height="280" fill="#ebe4cb"/>
+<rect x="768" y="436" width="12" height="216" fill="#ebe4cb"/>
+<rect x="-268" y="-652" width="12" height="396" fill="#ebe4cb"/>
+<rect x="-768" y="-268" width="500" height="12" fill="#ebe4cb"/>
+<rect x="-780" y="-268" width="12" height="524" fill="#ebe4cb"/>
+<rect x="-780" y="256" width="512" height="12" fill="#ebe4cb"/>
+<rect x="-268" y="256" width="12" height="396" fill="#ebe4cb"/>
+<circle cx="-704" cy="192" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-704" cy="112" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-704" cy="32" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-704" cy="-48" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-704" cy="-128" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-704" cy="-208" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="-208" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="-128" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="-48" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="32" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="112" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-624" cy="192" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="-208" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="-128" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="-48" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="32" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="112" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-544" cy="192" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="-208" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="-128" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="-48" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="32" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="112" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-464" cy="192" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="-208" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="-128" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="-48" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="32" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="112" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-384" cy="192" r="13" fill="#14586c" stroke="#6ff2ce" stroke-width="5"/>
+<circle cx="-186" cy="-370" r="29" fill="#ffbb44" stroke="#78450c" stroke-width="6"/>
+<path d="M680 0h222l-32 -26m32 26l-32 26" fill="none" stroke="#ef6653" stroke-width="12" stroke-linecap="round"/></g>
+<g fill="#f2f5e9" font-family="Microsoft YaHei, sans-serif" font-size="19"><text x="36" y="54" font-size="28" font-weight="bold">fishing   /   gm_water</text><text x="1065" y="54" text-anchor="end">BSP v20   ·   rev. 72</text>
+<text x="810" y="124" font-size="25">码头俯视图</text><text x="810" y="161" fill="#92babf">上方为 +Y，右方为 +X</text>
+<circle fill="#6ff2ce" cx="819" cy="228" r="7"/><text x="842" y="235">原图 30 个出生点</text>
+<circle fill="#ffbb44" cx="819" cy="278" r="7"/><text x="842" y="285">任务商人（新增）</text>
+<circle fill="#ef6653" cx="819" cy="328" r="7"/><text x="842" y="335">推荐抛竿方向</text>
+<text x="810" y="430">水面高度　6079</text><text x="810" y="471">码头高度　6080</text><text x="810" y="512">海床高度　−15104</text>
+<path d="M810 631v10h204.8v-10" fill="none" stroke="#edf2e9" stroke-width="2"/><text x="810" y="675">512 个地图单位</text>
+<text x="36" y="731" font-size="16" fill="#92babf">根据原图几何生成，仅显示码头附近区域。</text></g></svg>

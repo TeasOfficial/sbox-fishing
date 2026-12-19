@@ -1,0 +1,44 @@
+{
+  "Title": "Fishing · 海风码头",
+  "Type": "game",
+  "Org": "teasofficial",
+  "OrgTitle": "Teas Official",
+  "Ident": "fishing",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": "models/fishing/*.vmdl\nmodels/tackle/*.vmdl\nsounds/fishing/*.wav\nui/fishing/*.png",
+  "PublishUsedAssetsOnly": true,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "MaxPlayers": 4,
+    "MinPlayers": 1,
+    "TickRate": 50,
+    "GameNetworkType": "Multiplayer",
+    "MapSelect": "Unrestricted",
+    "MapList": [],
+    "RankType": "None",
+    "PerMapRanking": false,
+    "LeaderboardType": "None",
+    "CsProjName": "",
+    "StartupScene": "scenes/gm_water.scene",
+    "LaunchMode": "Launcher",
+    "ShowAvatar": false,
+    "RecommendedMinPlayers": 1,
+    "RecommendedMaxPlayers": 4,
+    "Coop": true,
+    "Versus": false,
+    "Description": "v0.1.0 · 超前测试版本。多项功能尚未完善，体验可能不稳定。\n\n一个人去栈桥等鱼，或和朋友一起出海。这里能钓到活鱼、奇物和制作材料。留意浮漂和铃声，大鱼冲刺时松开右键，等它力竭再收线。支持 1–4 人，当前主要完成了单人测试。\n\n按住左键蓄力，松开抛竿。右键收线，左键放线，R 收竿，E 拾取，Tab 打开菜单。新角色可以从空钩开始。\n\nFishing is an early playtest for 1–4 players. Cast from the pier, tire out a big catch, collect oddities and upgrade your gear. Multiplayer is still experimental. Hold left mouse to cast, release to throw. Reel with right mouse, let out line with left mouse, use E to collect your catch and Tab to open the menu.\n\nhttps://github.com/TeasOfficial/sbox-fishing",
+    "WorkshopTags": [
+      "Casual",
+      "Cozy",
+      "Social"
+    ],
+    "WorkshopId": 3858771470
+  }
+}

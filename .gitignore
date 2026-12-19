@@ -1,0 +1,42 @@
+# Editor files
+.vs/*
+.vscode/*
+*.csproj
+obj
+bin
+Properties/*
+code/Properties/*
+*launchSettings.json
+*.sln
+*.slnx
+*idea
+
+# Asset files
+.sbox/*
+*.generated.*
+*.*_c
+!*.shader_c
+*.los
+*.vpk
+
+# Exported / standalone games
+Exports/
+
+# Local reports, credentials and player data
+/output/*
+!/output/preview/
+/output/preview/fish.png
+/output/preview/pier.png
+/output/preview/shop.png
+*.db
+*.sqlite*
+*.log
+*.env
+.env.*
+*.user
+*.zip
+/data/
+fishing-import.json
+fishing-preview-*.json
+fishing-editor-qa-*.json
+fishing-qa-*.json

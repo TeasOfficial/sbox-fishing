@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#073044"/><stop offset=".39" stop-color="#11768a"/><stop offset=".68" stop-color="#86ddca"/><stop offset="1" stop-color="#f8da81"/></linearGradient>
+  <linearGradient id="fin" x2=".5" y2="1"><stop stop-color="#ec5430"/><stop offset=".45" stop-color="#ff9b39"/><stop offset="1" stop-color="#ffdf71"/></linearGradient>
+  <linearGradient id="sea" x2=".28" y2="1"><stop stop-color="#147f8c"/><stop offset="1" stop-color="#032535"/></linearGradient>
+  <path id="bird" d="M0 0 Q18 -7 30 4 Q39 -10 60 -10 Q41 -4 32 13 Q20 1 0 0"/>
+  <path id="wave" d="M-20 5 Q35 -20 80 0 T175 0 T270 0 T365 0 T460 0 T555 0 T650 0 T745 0 T840 0 V300 H-20Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+<circle cx="447" cy="497" r="217" fill="#ffdf89"/>
+<path d="M405 330H40L5 343H371ZM547 420H834V403H600ZM295 529H-10V509H229Z" opacity=".48" fill="#fff0b8"/>
+<path d="M0 529L36 506 112 520 173 495 254 525 286 562H0ZM560 556L646 498 724 519 800 490V570Z" fill="#21808a"/>
+<g fill="#10384b">
+<use href="#bird" transform="translate(82 297) scale(1.16)"/><use href="#bird" transform="translate(167 358) scale(.65)"/><use href="#bird" transform="translate(43 388) scale(.72)"/>
+<path d="M0 532L117 497 192 544 248 570H0Z"/>
+<path fill="#fff3ce" d="M76 514L98 392H124L145 520Z"/><path fill="#df593e" d="M91 431L128 420 133 445 86 458ZM79 493L137 479 143 507 76 516Z"/>
+<path d="M87 390H136V400H87ZM92 362H130V390H92ZM84 361L111 342 138 361Z"/><path fill="#ffe787" d="M99 367H122V388H99Z"/>
+</g>
+<use href="#wave" y="548" fill="#dcffdf"/><use href="#wave" y="555" fill="url(#sea)"/>
+<path d="M0 675Q160 620 254 656T516 638T817 673V810H0" fill="#08354a"/>
+<path d="M0 636Q143 574 274 625L191 590Q333 596 395 632Q546 553 718 577L640 605Q736 590 808 615Q685 612 559 675L425 656 392 679 300 668Q154 595 0 658Z" fill="#63dec5"/>
+<path d="M318 632Q252 557 176 538Q222 531 265 553Q256 518 209 473Q307 516 342 597L487 614Q594 516 708 526Q637 550 612 594L668 584Q588 639 502 663Z" fill="#fff6d9"/>
+<path d="M886 237C706 201 640 258 602 357" fill="none" stroke="#fff5cb" stroke-width="4"/>
+<g transform="rotate(-28 408 478)" stroke-linejoin="round" stroke="#0a3442" stroke-width="10">
+  <path d="M295 451Q327 356 430 363L412 421Z" fill="#f5832d"/>
+  <path d="M370 550L358 614Q419 608 460 541Z" fill="#ed622c"/>
+  <path d="M270 491Q206 474 149 409Q133 501 173 525L121 582Q183 607 267 528Q494 649 638 464L597 453 650 413Q497 314 270 491Z" fill="url(#fin)"/>
+  <path d="M269 501Q431 360 628 411Q458 323 269 482L174 445Z" fill="#e05536" stroke="none"/>
+  <path d="M269 519Q437 568 597 466L622 469Q486 625 269 519" fill="#fff0bf" stroke="none"/>
+  <path d="M491 408Q452 475 524 509" fill="none" stroke-width="8"/>
+  <path d="M459 465Q359 464 329 501Q396 547 459 465Z" fill="#ee632b" stroke-width="8"/>
+  <circle cx="553" cy="425" r="23" fill="#fff7db" stroke-width="7"/>
+  <circle cx="560" cy="422" r="12" fill="#092b37" stroke="none"/>
+  <path d="M342 452l18 -26M382 435l18 -25M424 422l12 -16" stroke="#fff1a1" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M0 702Q165 558 350 646L280 614Q399 605 472 644Q640 598 828 688V824H0" fill="#072c3f"/>
+<path d="M-10 691Q139 566 339 647Q156 594 -10 715ZM453 647Q626 572 823 684V705Q613 595 453 647Z" fill="#e0fff1"/>
+<g text-anchor="middle" font-family="Impact,Arial,sans-serif" font-size="201" letter-spacing="4">
+  <text x="400" y="243" fill="#052c3e" stroke="#052c3e" stroke-width="8">FISHING</text>
+  <text x="400" y="231" fill="#fff7dc">FISHING</text>
+</g>
+<g fill="#fff0cc" text-anchor="middle" font-weight="bold">
+  <text x="405" y="44" font-family="Arial,sans-serif" letter-spacing="9" font-size="23">TEAS OFFICIAL</text>
+  <text x="410" y="743" font-family="Microsoft YaHei" font-size="65" letter-spacing="20">海风码头</text>
+</g>
+<path d="M102 718H191M609 718H698" stroke="#ffbc63" stroke-width="6"/>
+</svg>

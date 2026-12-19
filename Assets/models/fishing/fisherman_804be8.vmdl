@@ -1,0 +1,63 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc29:version{3cec427c-1b0e-4d48-a90a-0436f33a6041} -->
+{
+  rootNode = {
+    _class = "RootNode"
+    children = [
+      {
+        _class = "MaterialGroupList"
+        children = [
+          {
+            _class = "DefaultMaterialGroup"
+            remaps = [
+              {
+                from = "part0.vmat"
+                to = "models/fishing/tex_0cda93602a3c.vmat"
+              },
+              {
+                from = "part1.vmat"
+                to = "models/fishing/tex_60903748c4e8.vmat"
+              },
+              {
+                from = "part2.vmat"
+                to = "models/fishing/tex_1c5e32ea67bb.vmat"
+              },
+              {
+                from = "part3.vmat"
+                to = "models/fishing/tex_a0b4a7355f44.vmat"
+              },
+              {
+                from = "part4.vmat"
+                to = "models/fishing/tex_c6da5e19e8f5.vmat"
+              },
+              {
+                from = "part5.vmat"
+                to = "models/fishing/tex_d49ca60c7ece.vmat"
+              },
+              {
+                from = "part6.vmat"
+                to = "models/fishing/tex_0e1374d9918e.vmat"
+              }
+            ]
+            use_global_default = false
+            global_default_material = "models/fishing/tex_0cda93602a3c.vmat"
+          }
+        ]
+      },
+      {
+        _class = "RenderMeshList"
+        children = [
+          {
+            _class = "RenderMeshFile"
+            name = "fisherman_804be8"
+            filename = "models/fishing/fisherman_804be8.obj"
+            import_scale = 1
+            import_filter = {
+              exclude_by_default = false
+              exception_list = []
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

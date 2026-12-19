@@ -1,0 +1,53 @@
+// Official sbox-cli run_csharp, only in an already running private editor QA copy.
+// This removes Harbor from the play copy at the end. Stop Play after the check.
+var h=Fishing.Harbor.Current;
+if (!Game.IsEditor || !Game.IsPlaying || h?.Local==null || h.World==null ||
+    h.SavePrefix!="fishing-editor-qa-" || h.Snapshot.People.Count!=1 || Game.ActiveScene.Name!="gm_water")
+    return "Requires a single local QA player in gm_water";
+var scene=Game.ActiveScene;
+var hud=scene.GetAllComponents<Fishing.HarborHud>().Single();
+var uiId=hud.GameObject.Id;
+var before=scene.GetAllComponents<ModelRenderer>().Count();
+var previews=new Dictionary<string,WeakReference>();
+void Track(string id)
+{
+    var path=Fishing.Book.Get(id).Sources[0];
+    var renderer=scene.GetAllComponents<ModelRenderer>().FirstOrDefault(r=>r.Model?.ResourcePath==path);
+    if (renderer!=null && !renderer.Model.IsError)previews[id]=new WeakReference(renderer.Model);
+}
+try
+{
+    h.Menu=false;
+    foreach (var id in new[]{"ba_money","ba_bread","ba_box","ba_pickaxe","ba_teddy","ba_portal","it_paper","it_stove2"})
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        h.Inspect=id;
+        await Task.Delay(250);
+        Track(id);
+    }
+}
+finally {if(h.IsValid())h.Inspect="";}
+for(int n=0;n<30;n++)
+{
+    cancellationToken.ThrowIfCancellationRequested();
+    await Task.Delay(1000);
+}
+// Let engine retention expire first. Collection here is diagnostic only, never used by the game.
+GC.Collect();
+await Task.Delay(600);
+GC.Collect();
+await Task.Delay(500);
+if(h!=Fishing.Harbor.Current || Game.ActiveScene!=scene || h.Snapshot.People.Count!=1 || h.Inspect!="" || h.Menu)
+    return "Test session changed, canceling removal";
+var held=previews.Where(x=>x.Value.IsAlive).Select(x=>x.Key).ToArray();
+var active=scene.GetAllComponents<ModelRenderer>().ToArray();
+var visiblePreviews=active.Count(r=>previews.Values.Any(w=>w.IsAlive && ReferenceEquals(w.Target,r.Model)));
+var rod=active.First(x=>x.GameObject.Name.EndsWith("grip")).GameObject.Id;
+var allIds=active.Select(x=>x.GameObject.Id).ToHashSet();
+h.Destroy();
+await Task.Delay(1450);
+var after=scene.GetAllComponents<ModelRenderer>().Count();
+var remaining=scene.GetAllObjects(true).Select(x=>x.Id).ToHashSet();
+return new{before,after,previewCount=previews.Count,held,visiblePreviews,
+    uiLeft=remaining.Contains(uiId),rodLeft=remaining.Contains(rod),
+    hostLeft=Fishing.Harbor.Current!=null,removedRenderers=allIds.Count(id=>!remaining.Contains(id))};
